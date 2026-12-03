@@ -1,45 +1,13 @@
 [
     {
-        "question": "Which chamber pumps blood into the aorta?",
+        "question": "Which chamber of the human heart receives oxygenated blood directly from the lungs via the pulmonary veins?",
         "options": [
             "Right atrium",
             "Right ventricle",
             "Left atrium",
-            "Left ventricle"
-        ],
-        "correct_answer": "Left ventricle",
-        "explanation": "The left ventricle pumps oxygenated blood into the aorta."
-    },
-    {
-        "question": "Which vitamin deficiency causes scurvy?",
-        "options": [
-            "Vitamin A",
-            "Vitamin B12",
-            "Vitamin C",
-            "Vitamin D"
-        ],
-        "correct_answer": "Vitamin C",
-        "explanation": "Vitamin C is essential for collagen synthesis."
-    },
-    {
-        "question": "Which organ produces bile?",
-        "options": [
-            "Heart",
-            "Liver",
-            "Kidney"
-        ],
-        "correct_answer": "Liver",
-        "explanation": "The liver produces bile."
-    },
-    {
-        "question": "Which chamber of the human heart receives oxygenated blood directly from the lungs?",
-        "options": [
-            "Right atrium",
-            "Left atrium",
-            "Right ventricle",
             "Left ventricle"
         ],
         "correct_answer": "Left atrium",
-        "explanation": "The left atrium receives oxygen-rich blood from the lungs via the pulmonary veins before passing it to the left ventricle to be pumped to the rest of the body."
+        "explanation": "The left atrium receives oxygenated blood returning from the lungs through the pulmonary veins. It then contracts to move the blood into the left ventricle, which pumps it to the rest of the body."
     }
 ]
