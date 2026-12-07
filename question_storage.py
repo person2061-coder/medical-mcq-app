@@ -4,7 +4,7 @@ from pathlib import Path
 project_folder=Path(__file__).resolve().parent
 question_file= project_folder / "question.json"
 def load_question():
-    if not os.path.exists("savequestion.json"):
+    if not os.path.exists("question.json"):
         return []
     try:
         with open(question_file,"r") as file:

@@ -8,13 +8,19 @@ load_dotenv()
 schema = {
         "type": "OBJECT",
         "properties": {
-            "question": {"type": "STRING"},
-            "options": {"type": "ARRAY",
-                    "items":{"type":"STRING"}},
-            "correct_answer": {"type": "STRING"},
-            "explanation":{"type":"STRING"}
-        },
-        "required": ["question", "options", "correct_answer","explanation"]
+            "questions": {"type": "ARRAY",
+                          "items":{"type":"OBJECT",
+                                   "properties":{
+                                       "question":{"type":"STRING"},
+                                       "options": {"type": "ARRAY",
+                                          "items":{"type":"STRING"}},
+                                       "correct_answer": {"type": "STRING"},
+                                     "explanation":{"type":"STRING"}
+        },"required": ["question", "options", "correct_answer","explanation"
+                       ]
+                          }
+            }
+        },"required":["questions"]
     }
 def client():
     gemini_client=genai.Client(
@@ -26,7 +32,7 @@ def client():
 def response(gemini_client):
     gemini_response = gemini_client.models.generate_content(
         model="gemini-3.6-flash",
-        contents="make a question on the human heart",
+        contents="Generate 5 multiple-choice questions on the human heart. Each question must have exactly 4 options, one correct answer, and an explanation.",
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             response_schema=schema
@@ -35,12 +41,16 @@ def response(gemini_client):
     return gemini_response
 gemini_client=client()
 gemini_response=response(gemini_client)
-new_question = json.loads(gemini_response.text)
+new_question = json.loads(gemini_response.text)["questions"]
 result=load_question()
-if new_question not in result:
-    result.append(new_question)
+saved_count=0
+for new in new_question:
+    if new not in result:
+        result.append(new)
+        saved_count +=1
+if saved_count > 0:
     save_question(result)
-    print("question saved")
+    print(f"{saved_count}question saved")
 else:
     print("this question already exists")
 
