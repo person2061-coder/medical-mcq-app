@@ -53,5 +53,93 @@
         ],
         "correct_answer": "Myocardium",
         "explanation": "The myocardium is the thick middle layer of the heart wall made of cardiac muscle cells that contract to pump blood throughout the body."
+    },
+    {
+        "question": "Which clinical test is considered the most sensitive for diagnosing an acute anterior cruciate ligament (ACL) tear?",
+        "options": [
+            "Lachman test",
+            "Anterior drawer test",
+            "Pivot-shift test",
+            "McMurray test"
+        ],
+        "correct_answer": "Lachman test",
+        "explanation": "The Lachman test has the highest sensitivity (around 95%) for detecting acute ACL tears because hamstring guarding is minimized at 20-30 degrees of knee flexion compared to the anterior drawer test."
+    },
+    {
+        "question": "Which tendon is most commonly involved in lateral epicondylitis (tennis elbow)?",
+        "options": [
+            "Extensor carpi radialis brevis",
+            "Extensor carpi radialis longus",
+            "Flexor carpi radialis",
+            "Extensor digitorum"
+        ],
+        "correct_answer": "Extensor carpi radialis brevis",
+        "explanation": "Lateral epicondylitis is primarily a tendinosis affecting the origin of the extensor carpi radialis brevis (ECRB) tendon, caused by repetitive wrist extension and forearm supination."
+    },
+    {
+        "question": "A fracture occurring at the metaphyseal-diaphyseal junction of the base of the fifth metatarsal is known as what?",
+        "options": [
+            "Jones fracture",
+            "Dancer's fracture",
+            "Lisfranc fracture",
+            "March fracture"
+        ],
+        "correct_answer": "Jones fracture",
+        "explanation": "A Jones fracture specifically occurs at the metaphyseal-diaphyseal junction of the fifth metatarsal. It is prone to nonunion or delayed healing due to poor vascular supply in this watershed area."
+    },
+    {
+        "question": "What is the most common direction of a traumatic glenohumeral (shoulder) dislocation in athletes?",
+        "options": [
+            "Anterior",
+            "Posterior",
+            "Inferior",
+            "Superior"
+        ],
+        "correct_answer": "Anterior",
+        "explanation": "Anterior dislocations account for over 90% to 95% of all traumatic shoulder dislocations, usually resulting from a combination of abduction, extension, and external rotation forces."
+    },
+    {
+        "question": "The classic 'unhappy triad' (O'Donoghue's triad) knee injury consists of damage to which three structures?",
+        "options": [
+            "Anterior cruciate ligament, medial collateral ligament, and medial meniscus",
+            "Anterior cruciate ligament, lateral collateral ligament, and lateral meniscus",
+            "Posterior cruciate ligament, medial collateral ligament, and medial meniscus",
+            "Anterior cruciate ligament, posterior cruciate ligament, and medial meniscus"
+        ],
+        "correct_answer": "Anterior cruciate ligament, medial collateral ligament, and medial meniscus",
+        "explanation": "O'Donoghue's classic unhappy triad consists of combined injuries to the anterior cruciate ligament (ACL), medial collateral ligament (MCL), and medial meniscus, typically caused by a valgus stress applied to a flexed and rotated knee."
+    },
+    {
+        "question": "A 68-year-old male presents with sudden-onset left-sided ptosis, a dilated non-reactive left pupil, and down-and-out deviation of the left eye. Neurological examination reveals right-sided hemiparesis involving the lower face, arm, and leg, alongside hyperreflexia and a Babinski sign on the right. Neuroimaging confirms a focal stroke. Which midbrain syndrome is present, and which vascular structures are typically implicated?",
+        "options": [
+            "Weber syndrome; paramedian perforating branches of the posterior cerebral artery",
+            "Benedikt syndrome; penetrating branches of the posterior communicating artery",
+            "Claude syndrome; circumferential branches of the basilar artery",
+            "Nothnagel syndrome; distal anterior inferior cerebellar artery"
+        ],
+        "correct_answer": "Weber syndrome; paramedian perforating branches of the posterior cerebral artery",
+        "explanation": "Weber syndrome (ventral midbrain syndrome) is characterized by ipsilateral oculomotor (CN III) nerve palsy combined with contralateral spastic hemiparesis. It results from an ischemic lesion affecting the oculomotor nerve fascicles and the corticospinal/corticobulbar pathways in the cerebral peduncle. The vascular supply to this ventral midbrain region typically stems from the paramedian perforating branches of the posterior cerebral artery (PCA) or the basilar artery bifurcation."
+    },
+    {
+        "question": "A patient experiences an acute ischemic stroke affecting the midbrain tegmentum. Clinical assessment reveals an ipsilateral third nerve palsy, contralateral rubral tremor, choreoathetosis, hemiataxia, and impairment of contralateral pain and temperature sensation. Which set of anatomical structures is damaged in this classic brainstem syndrome?",
+        "options": [
+            "CN III fascicles, red nucleus, superior cerebellar peduncle, and spinothalamic tract",
+            "CN III fascicles, substantia nigra, corticospinal tract, and medial lemniscus",
+            "CN III fascicles and superior cerebellar peduncle exclusively",
+            "Superior colliculus, interstitial nucleus of Cajal, and Edinger-Westphal nucleus"
+        ],
+        "correct_answer": "CN III fascicles, red nucleus, superior cerebellar peduncle, and spinothalamic tract",
+        "explanation": "Benedikt syndrome (tegmental midbrain stroke) affects the CN III fascicles leading to ipsilateral CN III palsy, the red nucleus and superior cerebellar peduncle leading to contralateral extrapyramidal movements (rubral/intention tremor, choreoathetosis) and ataxia, and the spinothalamic tract causing contralateral loss of pain and temperature. Claude syndrome involves the superior cerebellar peduncle without significant involvement of the red nucleus or spinothalamic tract."
+    },
+    {
+        "question": "A 55-year-old female presents with an ischemic stroke involving the dorsal midbrain tectum. Examination reveals defective vertical gaze, convergence-retraction nystagmus on attempted upward saccades, pupillary light-near dissociation, and bilateral eyelid retraction (Collier sign). Disruption of which anatomical center is primarily responsible for the vertical gaze restriction observed in this presentation?",
+        "options": [
+            "Rostral interstitial nucleus of the medial longitudinal fasciculus (riMLF) and posterior commissure",
+            "Paramedian pontine reticular formation (PPRF) and abducens nucleus",
+            "Edinger-Westphal nucleus and lateral geniculate nucleus",
+            "Nucleus ambiguus and solitary tract"
+        ],
+        "correct_answer": "Rostral interstitial nucleus of the medial longitudinal fasciculus (riMLF) and posterior commissure",
+        "explanation": "Dorsal midbrain (Parinaud) syndrome results from damage to the dorsal midbrain structures, particularly the tectum and pretectal areas. Vertical gaze control is mediated by the rostral interstitial nucleus of the medial longitudinal fasciculus (riMLF) and the posterior commissure. Damage to these pretectal structures disrupts supranuclear pathways for vertical saccades (especially upward gaze), producing vertical gaze palsy, convergence-retraction nystagmus, and pupillary light-near dissociation."
     }
 ]

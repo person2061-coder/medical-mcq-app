@@ -29,10 +29,10 @@ def client():
     )
     return gemini_client
     
-def response(gemini_client):
+def response(gemini_client,topic,difficulty,number):
     gemini_response = gemini_client.models.generate_content(
         model="gemini-3.6-flash",
-        contents="Generate 5 multiple-choice questions on the human heart. Each question must have exactly 4 options, one correct answer, and an explanation.",
+        contents=f"Generate {number} multiple-choice questions on the {topic} at the level of {difficulty}level difficulty. Each question must have exactly 4 options, one correct answer, and an explanation.",
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             response_schema=schema
@@ -40,7 +40,24 @@ def response(gemini_client):
     )
     return gemini_response
 gemini_client=client()
-gemini_response=response(gemini_client)
+topic=input("enter the topic:").strip()
+while not topic:
+    print("please enter the topic")
+    topic=input("enter the topic:").strip()
+difficulty=input("enter the level of difficulty easy/medium/hard:").strip().lower()
+while difficulty not in ["easy","medium","hard"]:
+    print("invalid difficulty please try again")
+    difficulty=input("enter the level of difficulty easy/medium/hard:").strip().lower()
+while True:
+    try:
+        number=int(input("enter the number of question to generate:"))
+        if number > 0:
+            break
+        else:
+            print("enter number greater than 0 ")
+    except ValueError:
+        print("enter the whole number greater than 0")
+gemini_response=response(gemini_client,topic,difficulty,number)
 new_question = json.loads(gemini_response.text)["questions"]
 result=load_question()
 saved_count=0
@@ -68,6 +85,6 @@ def run_quiz(result):
         print("explaination:",result["explanation"])
         return 0
 score=0
-for question in result:
+for question in new_question:
    score += run_quiz(question)
-print (f"you score is:{score}/{len(result)}")
+print (f"you score is:{score}/{len(new_question)}")
