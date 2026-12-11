@@ -18,6 +18,7 @@ def load_question():
     if not isinstance(question, list):
         raise ValueError("Question data must be a list.")
     required_fields=[
+        "topic",
         "question",
         "options",
         "correct_answer",
@@ -26,6 +27,8 @@ def load_question():
     for questions in question:
         if not isinstance(questions,dict):
             raise ValueError("the question must be dictionary")
+        if not isinstance(questions["topic"],str):
+            raise ValueError("the topic must be string")
         if not isinstance(questions["question"],str):
             raise ValueError("the question must be string")
         if not isinstance(questions["options"],list):

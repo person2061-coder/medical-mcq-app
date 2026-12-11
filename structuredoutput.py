@@ -11,13 +11,13 @@ schema = {
             "questions": {"type": "ARRAY",
                           "items":{"type":"OBJECT",
                                    "properties":{
+                                       "topic":{"type":"STRING"},
                                        "question":{"type":"STRING"},
                                        "options": {"type": "ARRAY",
                                           "items":{"type":"STRING"}},
                                        "correct_answer": {"type": "STRING"},
                                      "explanation":{"type":"STRING"}
-        },"required": ["question", "options", "correct_answer","explanation"
-                       ]
+        },"required": ["topic","question", "options", "correct_answer","explanation"]
                           }
             }
         },"required":["questions"]
@@ -32,7 +32,16 @@ def client():
 def response(gemini_client,topic,difficulty,number):
     gemini_response = gemini_client.models.generate_content(
         model="gemini-3.6-flash",
-        contents=f"Generate {number} multiple-choice questions on the {topic} at the level of {difficulty}level difficulty. Each question must have exactly 4 options, one correct answer, and an explanation.",
+        contents=f"""
+            Generate {number} multiple-choice questions on {topic}
+            at {difficulty} difficulty.
+
+            For every question:
+            - Set the topic field to exactly "{topic}".
+            - Provide exactly 4 options.
+            - Provide one correct answer.
+            - Provide an explanation.
+            """,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             response_schema=schema
@@ -76,15 +85,21 @@ def run_quiz(result):
     print("\n" + result["question"])
     for index,option in enumerate(result["options"],start=1):
         print(f"{index}.{option}")
-    user_answer= input("enter the correct options 1-4:")
+    while True:
+        user_answer= input("enter the correct options 1-4:").strip()
+        if user_answer in ["1","2","3","4"]:
+            break
+        print("enter the valid option")
+
     if user_answer==str(result["options"].index(result["correct_answer"])+1):
         print("you are right")
-        return 1 
+        score = 1 
     else:
         print("you are wrong")
         print("\n correct:",result["correct_answer"])
-        print("explaination:",result["explanation"])
-        return 0
+        score = 0
+    print("explaination:",result["explanation"])
+    return score
 def conduct_quiz(questions):
     score=0
     for question in questions:
@@ -96,22 +111,23 @@ def practice_saved_question():
         print("no questions available")
         return
     conduct_quiz(questions)
-while True:
-    print("\n welcome to medical mcq app")
-    print("1.generate new question")
-    print("2.practice the saved question")
-    print("3.Exit")
-    choice=int(input("enter the number of your choice"))
-    if choice == 1:
-        questions=generate_question()
-        conduct_quiz(questions)
-    elif choice == 2:
-        practice_saved_question()
-    elif choice == 3:
-        print("thanks for using the medical quiz app ")
-        break
-    else:
-        print("enter the valid number")
+def main_menu():
+    while True:
+        print("\n welcome to medical mcq app")
+        print("1.generate new question")
+        print("2.practice the saved question")
+        print("3.Exit")
+        choice=int(input("enter the number of your choice"))
+        if choice == 1:
+            questions=generate_question()
+            conduct_quiz(questions)
+        elif choice == 2:
+            practice_saved_question()
+        elif choice == 3:
+            print("thanks for using the medical quiz app ")
+            break
+        else:
+            print("enter the valid number")
 
 if __name__ == "__main__":
     main_menu()
