@@ -39,38 +39,39 @@ def response(gemini_client,topic,difficulty,number):
         )
     )
     return gemini_response
-gemini_client=client()
-topic=input("enter the topic:").strip()
-while not topic:
-    print("please enter the topic")
+def generate_question():
+    gemini_client=client()
     topic=input("enter the topic:").strip()
-difficulty=input("enter the level of difficulty easy/medium/hard:").strip().lower()
-while difficulty not in ["easy","medium","hard"]:
-    print("invalid difficulty please try again")
+    while not topic:
+        print("please enter the topic")
+        topic=input("enter the topic:").strip()
     difficulty=input("enter the level of difficulty easy/medium/hard:").strip().lower()
-while True:
-    try:
-        number=int(input("enter the number of question to generate:"))
-        if number > 0:
-            break
-        else:
-            print("enter number greater than 0 ")
-    except ValueError:
-        print("enter the whole number greater than 0")
-gemini_response=response(gemini_client,topic,difficulty,number)
-new_question = json.loads(gemini_response.text)["questions"]
-result=load_question()
-saved_count=0
-for new in new_question:
-    if new not in result:
-        result.append(new)
-        saved_count +=1
-if saved_count > 0:
-    save_question(result)
-    print(f"{saved_count}question saved")
-else:
-    print("this question already exists")
-
+    while difficulty not in ["easy","medium","hard"]:
+        print("invalid difficulty please try again")
+        difficulty=input("enter the level of difficulty easy/medium/hard:").strip().lower()
+    while True:
+        try:
+            number=int(input("enter the number of question to generate:"))
+            if number > 0:
+                break
+            else:
+                print("enter number greater than 0 ")
+        except ValueError:
+            print("enter the whole number greater than 0")
+    gemini_response=response(gemini_client,topic,difficulty,number)
+    new_question = json.loads(gemini_response.text)["questions"]
+    result=load_question()
+    saved_count=0
+    for new in new_question:
+        if new not in result:
+            result.append(new)
+            saved_count +=1
+    if saved_count > 0:
+        save_question(result)
+        print(f"{saved_count}question saved")
+    else:
+        print("this question already exists")
+    return new_question
 def run_quiz(result):
     print("\n" + result["question"])
     for index,option in enumerate(result["options"],start=1):
@@ -84,7 +85,34 @@ def run_quiz(result):
         print("\n correct:",result["correct_answer"])
         print("explaination:",result["explanation"])
         return 0
-score=0
-for question in new_question:
-   score += run_quiz(question)
-print (f"you score is:{score}/{len(new_question)}")
+def conduct_quiz(questions):
+    score=0
+    for question in questions:
+        score += run_quiz(question)
+    print (f"you score is:{score}/{len(questions)}")
+def practice_saved_question():
+    questions = load_question()
+    if not questions:
+        print("no questions available")
+        return
+    conduct_quiz(questions)
+while True:
+    print("\n welcome to medical mcq app")
+    print("1.generate new question")
+    print("2.practice the saved question")
+    print("3.Exit")
+    choice=int(input("enter the number of your choice"))
+    if choice == 1:
+        questions=generate_question()
+        conduct_quiz(questions)
+    elif choice == 2:
+        practice_saved_question()
+    elif choice == 3:
+        print("thanks for using the medical quiz app ")
+        break
+    else:
+        print("enter the valid number")
+
+if __name__ == "__main__":
+    main_menu()
+
