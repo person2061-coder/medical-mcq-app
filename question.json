@@ -46,5 +46,125 @@
         ],
         "correct_answer": "To carry oxygen to tissues",
         "explanation": "Red blood cells contain hemoglobin, a protein that binds to oxygen in the lungs and delivers it to tissues throughout the body."
+    },
+    {
+        "topic": "surgery",
+        "question": "Which nerve structure is most susceptible to injury during a submandibular gland resection, leading to weakness in lower lip depression?",
+        "options": [
+            "Marginal mandibular branch of the facial nerve",
+            "Lingual nerve",
+            "Hypoglossal nerve",
+            "Cervical branch of the facial nerve"
+        ],
+        "correct_answer": "Marginal mandibular branch of the facial nerve",
+        "explanation": "The marginal mandibular branch of the facial nerve runs superficial to the capsule of the submandibular gland and deep to the platysma muscle. Damage to this nerve paralyzes the depressor anguli oris muscle, causing drooping of the corner of the mouth and lip weakness."
+    },
+    {
+        "topic": "surgery",
+        "question": "In the surgical management of acute mesenteric ischemia caused by arterial embolism, which arterial location is most commonly occluded?",
+        "options": [
+            "Superior mesenteric artery 3 to 8 cm distal to its origin",
+            "Origin of the celiac axis",
+            "Inferior mesenteric artery near its bifurcation",
+            "Renal artery junction with the abdominal aorta"
+        ],
+        "correct_answer": "Superior mesenteric artery 3 to 8 cm distal to its origin",
+        "explanation": "Emboli originating from the heart or aorta typically lodge at anatomical narrowings in the superior mesenteric artery (SMA), most commonly 3 to 8 cm distal to the SMA origin, often sparing the proximal jejunal branches."
+    },
+    {
+        "topic": "surgery",
+        "question": "Which anatomic landmark is primarily utilized by surgeons to locate and protect the recurrent laryngeal nerve during thyroid surgery?",
+        "options": [
+            "Zuckerkandl's tubercle",
+            "Triangle of Petit",
+            "Calot's triangle",
+            "Hesselbach's triangle"
+        ],
+        "correct_answer": "Zuckerkandl's tubercle",
+        "explanation": "Zuckerkandl's tubercle is a posterior lateral projection of the thyroid gland. The recurrent laryngeal nerve usually travels deep or medial to this tubercle, making it a critical anatomical landmark during thyroidectomy."
+    },
+    {
+        "topic": "surgery",
+        "question": "Achieving the Critical View of Safety (CVS) during a laparoscopic cholecystectomy requires which set of steps before clipping or dividing any structures?",
+        "options": [
+            "Clearing the hepatocystic triangle of fat/fibrous tissue, dissecting the lower gallbladder off the cystic plate, and visualising exactly two structures entering the gallbladder",
+            "Identification of the common bile duct, main hepatic artery, and right hepatic vein",
+            "Dissection of Calot's triangle until the gastroduodenal artery is clearly exposed",
+            "Ligation of the cystic duct prior to dissecting the cystic artery out from the liver bed"
+        ],
+        "correct_answer": "Clearing the hepatocystic triangle of fat/fibrous tissue, dissecting the lower gallbladder off the cystic plate, and visualising exactly two structures entering the gallbladder",
+        "explanation": "The Critical View of Safety requires three criteria: 1) The hepatocystic triangle must be cleared of fat and fibrous tissue, 2) The lower part of the gallbladder must be separated from the cystic plate, and 3) Only two structures (cystic duct and cystic artery) should be seen entering the gallbladder."
+    },
+    {
+        "topic": "surgery",
+        "question": "What electrolyte abnormality is the classic hallmark sign of refeeding syndrome in a severely malnourished postoperative patient starting total parenteral nutrition?",
+        "options": [
+            "Hypophosphatemia",
+            "Hyperkalemia",
+            "Hypercalcemia",
+            "Hyponatremia"
+        ],
+        "correct_answer": "Hypophosphatemia",
+        "explanation": "Refeeding syndrome occurs when reintroducing carbohydrates triggers insulin secretion, causing cellular uptake of phosphate, potassium, and magnesium. Severe hypophosphatemia is the signature feature, potentially leading to cardiac failure, arrhythmias, and death."
+    },
+    {
+        "topic": "ent",
+        "question": "Which anatomical structure connects the middle ear to the nasopharynx to equalize pressure?",
+        "options": [
+            "Eustachian tube",
+            "Cochlea",
+            "Tympanic membrane",
+            "External auditory canal"
+        ],
+        "correct_answer": "Eustachian tube",
+        "explanation": "The Eustachian tube connects the middle ear cavity to the nasopharynx and helps equalize air pressure on both sides of the eardrum."
+    },
+    {
+        "topic": "ent",
+        "question": "What is the medical term for a nosebleed?",
+        "options": [
+            "Epistaxis",
+            "Otitis media",
+            "Rhinitis",
+            "Tinnitus"
+        ],
+        "correct_answer": "Epistaxis",
+        "explanation": "Epistaxis is the medical term used to describe bleeding from the nose or nasal cavity."
+    },
+    {
+        "topic": "ent",
+        "question": "What is the medical term for a nosebleed?",
+        "options": [
+            "Epistaxis",
+            "Otitis media",
+            "Rhinitis",
+            "Sinusitis"
+        ],
+        "correct_answer": "Epistaxis",
+        "explanation": "Epistaxis is the medical term for a nosebleed, which commonly occurs due to dry air, irritation, or minor injury."
+    },
+    {
+        "topic": "ent",
+        "question": "Which structure connects the middle ear to the back of the nose and throat?",
+        "options": [
+            "Eustachian tube",
+            "Cochlea",
+            "Tympanic membrane",
+            "Stapes"
+        ],
+        "correct_answer": "Eustachian tube",
+        "explanation": "The Eustachian tube connects the middle ear cavity to the back of the nose and throat, helping to equalize pressure."
+    },
+    {
+        "topic": "ent",
+        "question": "What is the medical term for the eardrum?",
+        "options": [
+            "Tympanic membrane",
+            "Pinna",
+            "Cochlea",
+            "Eustachian tube"
+        ],
+        "correct_answer": "Tympanic membrane",
+        "explanation": "The tympanic membrane is the tissue that separates the outer ear from the middle ear and vibrates in response to sound waves."
     }
 ]
